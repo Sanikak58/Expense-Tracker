@@ -42,3 +42,19 @@ This project is developed for educational purposes.
 ## Author
 
 BTech Graduate | Full Stack Development
+
+## Screenshots
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard_Page.png)
+
+### Add Expenses
+![Add Expenses](screenshots/Add_Expenses.png)
+
+### Budget Management
+![Budget Management](screenshots/Budget_Management.png)
+
+### Reports
+![Reports](screenshots/Reports_Page.png)
